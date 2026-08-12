@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-charcoal text-soft-ivory font-inter antialiased;
+    background: linear-gradient(180deg, #0C0C0F 0%, #1A1A1F 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-sandgold via-lavender to-smoky-rose bg-clip-text text-transparent;
+  }
+  
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(214, 178, 108, 0.3);
+  }
+  
+  .glow-effect-hover:hover {
+    box-shadow: 0 0 30px rgba(214, 178, 108, 0.5);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  /* Скрытие элементов управления звуком в видео */
+  .video-no-sound video::-webkit-media-controls-volume-slider,
+  .video-no-sound video::-webkit-media-controls-mute-button {
+    display: none !important;
+  }
+  
+  .video-no-sound video::-webkit-media-controls-panel {
+    display: flex !important;
+  }
+  
+  /* Для Firefox и других браузеров */
+  .video-no-sound video {
+    --media-controls-mute-button-display: none;
+  }
+  
+  /* Скрытие кнопки звука через селекторы */
+  .video-no-sound video::-webkit-media-controls-enclosure {
+    overflow: hidden;
+  }
+}
