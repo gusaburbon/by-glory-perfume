@@ -4,8 +4,15 @@ import { useRef } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { translations, socialLinks } from '../data/translations';
 
-// Пока отдельных фото флаконов нет в public — общий фон.
-const getPerfumeImage = () => '/2025-11-09 20.24.07.jpg';
+const perfumeImages = {
+  'Dark Aura': '/dark-aura.jpg',
+  'Eternal Touch': '/eternal-touch.jpg',
+  'Velvet Moon': '/velvet-moon.jpg',
+  'Old Money': '/old-money.jpg',
+};
+
+const getPerfumeImage = (perfumeName) =>
+  perfumeImages[perfumeName] || '/2025-11-09 20.24.07.jpg';
 
 export const Catalog = () => {
   const { lang } = useLanguage();
