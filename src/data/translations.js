@@ -97,6 +97,7 @@ export const translations = {
         {
           text: 'Качество масел — люкс! Держится дольше, чем брендовые духи.',
           author: 'Елена',
+          video: '/мастер класс/IMG_6242.MOV',
         },
       ],
     },
@@ -291,6 +292,7 @@ export const translations = {
         {
           text: 'The quality of oils is luxury! Lasts longer than brand perfumes.',
           author: 'Elena',
+          video: '/мастер класс/IMG_6242.MOV',
         },
       ],
     },
