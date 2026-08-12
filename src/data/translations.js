@@ -7,7 +7,7 @@ export const translations = {
     },
     hero: {
       title: '✨ Открой мир редких ароматов | By Glory',
-      subtitle: 'Создай свой уникальный парфюм или выбери оригинальные ароматы, которых нет в России. Премиальные масла из Дубая, Египта и Франции. Доставка по всему миру.',
+      subtitle: 'Создай свой уникальный парфюм или выбери оригинальные ароматы, которых нет в масс-маркете. Премиальные масла из Дубая, Египта и Франции. Доставка по всему миру и по России.',
       createBtn: '🪄 Создать свой аромат →',
       catalogBtn: '🛍 Перейти в каталог →',
     },
@@ -21,7 +21,7 @@ export const translations = {
         },
         {
           title: 'Консультация',
-          desc: 'Онлайн или в мастерской в Паттайе (Stylus Pattaya).',
+          desc: 'Онлайн-консультация: подбираем направление, ноты и формат.',
         },
         {
           title: 'Создание формулы',
@@ -29,10 +29,10 @@ export const translations = {
         },
         {
           title: 'Доставка и сопровождение',
-          desc: 'Стильная упаковка, доставка по всему миру, формула сохраняется для повторного заказа.',
+          desc: 'Стильная упаковка, доставка по всему миру и по России, формула сохраняется для повторного заказа.',
         },
       ],
-      masterclass: '🌸 Мастер-классы — создайте свой аромат лично в Паттайе и заберите его в тот же день.',
+      masterclass: '🌸 Мастер-классы — создайте свой аромат вместе с мастером и заберите его в тот же день.',
     },
     products: {
       title: 'Что вы найдёте у нас',
@@ -66,7 +66,7 @@ export const translations = {
         {
           icon: '💫',
           title: 'Мастер-классы',
-          desc: 'Создайте свой аромат лично в Паттайе и заберите его в тот же день.',
+          desc: 'Создайте свой аромат вместе с мастером и заберите его в тот же день.',
         },
         {
           icon: '⚡',
@@ -75,8 +75,8 @@ export const translations = {
         },
         {
           icon: '🌍',
-          title: 'Доставка по всему миру',
-          desc: 'Отправляем по всему миру. Формула сохраняется — можно заказать повторно.',
+          title: 'Доставка по миру и России',
+          desc: 'Отправляем по всему миру и по России. Формула сохраняется — можно заказать повторно.',
         },
       ],
     },
@@ -86,17 +86,17 @@ export const translations = {
       items: [
         {
           text: 'Мой аромат — как отражение характера. Никто больше не пахнет так.',
-          author: 'Евгения, Паттайя',
+          author: 'Евгения',
           video: '/мастер класс/2025-11-09 20.42.45.mp4',
         },
         {
           text: 'Сходил с любимой на мастер класс Глории, создал невероятный аромат в тесном тандеме с мастером, спасибо за возможность и профессионализм.',
-          author: 'Михаил, Паттайя',
+          author: 'Михаил',
           video: '/мастер класс/2025-11-09 20.43.04.mp4',
         },
         {
           text: 'Качество масел — люкс! Держится дольше, чем брендовые духи.',
-          author: 'Елена, Дубай',
+          author: 'Елена',
         },
       ],
     },
@@ -108,7 +108,7 @@ export const translations = {
         { icon: '💧', text: 'Гибкий объём (5–100 мл)' },
         { icon: '💌', text: 'Формула сохраняется' },
         { icon: '⚡', text: 'Быстрая реализация' },
-        { icon: '🌍', text: 'Международная доставка' },
+        { icon: '🌍', text: 'Доставка по миру и России' },
       ],
     },
     catalog: {
@@ -189,7 +189,7 @@ export const translations = {
       ],
     },
     footer: {
-      address: '📍 By Glory | Pattaya, Thailand',
+      address: '📍 By Glory | Доставка по всему миру и по России',
       copyright: '© By Glory — парфюмерное ателье ароматов. Это не просто духи. Это ты — в аромате.',
     },
   },
@@ -201,7 +201,7 @@ export const translations = {
     },
     hero: {
       title: '✨ Discover rare fragrances | By Glory',
-      subtitle: 'Create your signature perfume or choose original scents not available in Russia. Premium oils from Dubai, Egypt and France. Worldwide shipping.',
+      subtitle: 'Create your signature perfume or choose original scents beyond the mass market. Premium oils from Dubai, Egypt and France. Shipping worldwide and across Russia.',
       createBtn: '🪄 Create your scent →',
       catalogBtn: '🛍 View catalog →',
     },
@@ -215,7 +215,7 @@ export const translations = {
         },
         {
           title: 'Consultation',
-          desc: 'Online or at our Pattaya studio (Stylus Pattaya).',
+          desc: 'Online consultation: we choose the direction, notes and format.',
         },
         {
           title: 'Formula creation',
@@ -223,10 +223,10 @@ export const translations = {
         },
         {
           title: 'Delivery & support',
-          desc: 'Stylish packaging, worldwide delivery, formula saved for reprints.',
+          desc: 'Stylish packaging, shipping worldwide and across Russia, formula saved for reprints.',
         },
       ],
-      masterclass: '🌸 Masterclasses — create your scent in person in Pattaya and take it home the same day.',
+      masterclass: '🌸 Masterclasses — create your scent with a master and take it home the same day.',
     },
     products: {
       title: 'What you\'ll find with us',
@@ -260,7 +260,7 @@ export const translations = {
         {
           icon: '💫',
           title: 'Masterclasses',
-          desc: 'Create your scent in person in Pattaya and take it home the same day.',
+          desc: 'Create your scent with a master and take it home the same day.',
         },
         {
           icon: '⚡',
@@ -269,8 +269,8 @@ export const translations = {
         },
         {
           icon: '🌍',
-          title: 'Worldwide shipping',
-          desc: 'We ship worldwide. Formula is saved — you can reorder anytime.',
+          title: 'Shipping worldwide & Russia',
+          desc: 'We ship worldwide and across Russia. Formula is saved — you can reorder anytime.',
         },
       ],
     },
@@ -280,17 +280,17 @@ export const translations = {
       items: [
         {
           text: 'My scent is like a reflection of my character. No one else smells like this.',
-          author: 'Evgenia, Pattaya',
+          author: 'Evgenia',
           video: '/мастер класс/2025-11-09 20.42.45.mp4',
         },
         {
           text: 'Went with my loved one to Gloria\'s masterclass, created an incredible scent in close collaboration with the master, thank you for the opportunity and professionalism.',
-          author: 'Mikhail, Pattaya',
+          author: 'Mikhail',
           video: '/мастер класс/2025-11-09 20.43.04.mp4',
         },
         {
           text: 'The quality of oils is luxury! Lasts longer than brand perfumes.',
-          author: 'Elena, Dubai',
+          author: 'Elena',
         },
       ],
     },
@@ -302,7 +302,7 @@ export const translations = {
         { icon: '💧', text: 'Flexible volume (5–100 ml)' },
         { icon: '💌', text: 'Formula saved' },
         { icon: '⚡', text: 'Fast delivery' },
-        { icon: '🌍', text: 'International shipping' },
+        { icon: '🌍', text: 'Shipping worldwide & Russia' },
       ],
     },
     catalog: {
@@ -383,7 +383,7 @@ export const translations = {
       ],
     },
     footer: {
-      address: '📍 By Glory | Pattaya, Thailand',
+      address: '📍 By Glory | Shipping worldwide and across Russia',
       copyright: '© By Glory — perfumery atelier. This is not just perfume. It\'s you — in scent.',
     },
   },
