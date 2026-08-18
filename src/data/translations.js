@@ -392,7 +392,7 @@ export const translations = {
 };
 
 export const socialLinks = {
-  telegram: 'https://t.me/byglory_perfume',
+  telegram: 'https://t.me/glory_perfume',
   whatsapp: 'https://wa.me/79313888508',
   instagram: 'https://www.instagram.com/byglory_perfume',
   email: 'mailto:guschchinyuriy@gmail.com',

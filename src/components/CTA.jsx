@@ -32,7 +32,7 @@ export const CTA = () => {
     e.preventDefault();
     // Здесь можно добавить отправку формы
     const message = `Новая заявка от ${formData.name}\n\nWhatsApp: ${formData.whatsapp}\nTelegram: ${formData.telegram}\nEmail: ${formData.email}\nАромат: ${formData.perfume || 'Не выбран'}\nАрома-масло: ${formData.oil || 'Не выбрано'}\nКомментарий: ${formData.comment}`;
-    const telegramUrl = `https://t.me/byglory_perfume?text=${encodeURIComponent(message)}`;
+    const telegramUrl = `https://t.me/glory_perfume?text=${encodeURIComponent(message)}`;
     window.open(telegramUrl, '_blank');
     
     // Сброс формы
